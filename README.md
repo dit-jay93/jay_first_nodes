@@ -2,6 +2,8 @@
 
 ComfyUI용 커스텀 노드 모음입니다. 영상 제작 및 이미지 처리를 위한 전문 도구들을 제공합니다.
 
+![Jay Film Grain Node](screenshot.png)
+
 ## 📦 설치 방법
 
 ### 방법 1: Git Clone (권장)
